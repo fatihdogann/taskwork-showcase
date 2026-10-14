@@ -1,69 +1,71 @@
 # TaskWork
 
-**Görevler, takvim ve ritüeller tek yerde.**
+**English** · [Türkçe](README.tr.md)
 
-TaskWork; yapılacak işleri, zaman planını, alışkanlıkları ve günlük değerlendirmeyi
-aynı kişisel yaşam panosunda birleştiren web ve mobil uygulamadır.
+**Tasks, calendar and habits in one place.**
 
-| Bağlantı | Kullanım |
+TaskWork is a web and mobile planner combining tasks, scheduling, habits,
+focus sessions and daily reviews in one personal workspace.
+
+| Link | Access |
 | --- | --- |
-| [Canlı web uygulaması](https://taskwork.mehmetfatihdogan.com.tr/) | Tarayıcıdan kullanma |
-| [Tanıtım ve kullanım bilgisi](https://taskwork.mehmetfatihdogan.com.tr/bilgi) | Özellikler, ekranlar ve sık sorulan sorular |
-| [App Store](https://apps.apple.com/app/id6817678838) | iPhone uygulaması |
-| [Google Play](https://play.google.com/store/apps/details?id=com.mehmetfatihdogan.taskwork) | Android uygulaması |
+| [Live web app](https://taskwork.mehmetfatihdogan.com.tr/) | Use in your browser |
+| [Product and usage guide](https://taskwork.mehmetfatihdogan.com.tr/bilgi) | Features, screenshots and FAQs |
+| [App Store](https://apps.apple.com/app/id6817678838) | iPhone app |
+| [Google Play](https://play.google.com/store/apps/details?id=com.mehmetfatihdogan.taskwork) | Android app |
 
-![TaskWork: görev kartları, kategoriler ve günlük çalışma panosu](assets/pano.png)
+![TaskWork: task cards, categories and daily planning board](assets/pano.png)
 
-## Özellikler
+## Features
 
-- **Görev panoları:** kategoriler, kartlar, alt görevler, etiketler, öncelik ve tarih; sürükle/bırak ile düzenleme.
-- **Günlük akış:** Bugün, Gelen kutusu ve Tamamlanan görünümleri; arama ve filtreler.
-- **Takvim:** etkinlikler ve görevleri aynı zaman planında görme.
-- **Ritüeller:** alışkanlık sıklığı ve günlük tamamlama takibi.
-- **Odak:** çalışma oturumları ve zamanlayıcı.
-- **Günlük değerlendirme:** notlar, gün değerlendirmesi ve geçmiş kayıtları.
-- **Ortak panolar:** davet ve rol tabanlı paylaşım.
-- **Cihazlar arasında kullanım:** isteğe bağlı hesap eşitlemesi; çevrimdışı çalışma, Türkçe/İngilizce ve açık/koyu tema.
+- **Task boards:** categories, cards, subtasks, labels, priorities and dates; drag-and-drop organization.
+- **Daily workflow:** Today, Inbox and Completed views, search and filters.
+- **Calendar:** events and tasks in the same schedule.
+- **Habits:** recurring routines and daily completion tracking.
+- **Focus:** work sessions and a timer.
+- **Daily reviews:** notes, reflections and past entries.
+- **Shared boards:** invitations and role-based sharing.
+- **Cross-device use:** optional account sync, offline work, Turkish/English and light/dark themes.
 
 <details>
-<summary>Mobil günlük görünümü</summary>
+<summary>Mobile journal view</summary>
 
-<img src="assets/gunluk.png" alt="TaskWork mobil günlük değerlendirme ekranı" width="360">
+<img src="assets/gunluk.png" alt="TaskWork mobile daily review" width="360">
 
 </details>
 
-## Teknoloji
+## Technology
 
-| Katman | Teknoloji ve görevi |
+| Layer | Technology and purpose |
 | --- | --- |
-| Web | React, TypeScript, Vite; ortak arayüz ve uygulama mantığı |
-| Yerel veri | Tarayıcı/cihaz depolaması; çevrimdışı kayıt ve çalışma |
-| Hesap ve eşitleme | Supabase Auth, PostgreSQL ve erişim politikaları |
-| Mobil | Capacitor; aynı web çekirdeğinin Android/iOS paketlenmesi |
-| Cihaz entegrasyonları | Yerel bildirim, takvim, paylaşım ve platform köprüleri |
-| Otomatik kontroller | Vitest, TypeScript, Biome ve derleme kontrolleri |
+| Web | React, TypeScript, Vite; shared UI and application logic |
+| Local data | Browser/device storage; offline records and editing |
+| Accounts and sync | Supabase Auth, PostgreSQL and access policies |
+| Mobile | Capacitor; packaging the shared web core for Android/iOS |
+| Device integrations | Local notifications, calendar, sharing and platform bridges |
+| Automated checks | Vitest, TypeScript, Biome and build checks |
 
-## Mimari
+## Architecture
 
 ```mermaid
 flowchart LR
-    Browser[Web tarayıcısı] --> Core[React / TypeScript uygulama çekirdeği]
+    Browser[Web browser] --> Core[React / TypeScript application core]
     Mobile[Android / iOS - Capacitor] --> Core
-    Core --> Local[(Cihazdaki yerel veri)]
-    Core <-->|Hesapla isteğe bağlı eşitleme| Cloud[Supabase Auth / PostgreSQL]
-    Mobile --> Native[Bildirim, takvim ve platform köprüleri]
+    Core --> Local[(Local device data)]
+    Core <-->|Optional account sync| Cloud[Supabase Auth / PostgreSQL]
+    Mobile --> Native[Notifications, calendar and platform bridges]
 ```
 
-Web ve mobil, aynı uygulama çekirdeğini kullanır. Mobilde platform özellikleri
-ayrı köprülerle bağlanır. Yerel kayıt ve hesap eşitlemesi birlikte çalışır;
-hesap/ortak pano erişimi sunucu tarafı politikalarıyla sınırlandırılır.
+Web and mobile use the same application core. Platform features connect through
+dedicated bridges. Local storage and account sync work together; server-side
+policies restrict access to account data and shared boards.
 
-## Geliştirici
+## Developer
 
-**Mehmet Fatih Doğan** — ürün ve arayüz tasarımı, uygulama mantığı, veri/eşitleme,
-mobil entegrasyonlar, testler ve yayın akışı.
+**Mehmet Fatih Doğan** — product/UI design, application logic, data and sync,
+mobile integrations, tests and publishing.
 
-[Portfolyo ve iletişim](https://mehmetfatihdogan.com.tr/) · [GitHub](https://github.com/fatihdogann)
+[Portfolio & contact](https://mehmetfatihdogan.com.tr/en/) · [GitHub](https://github.com/fatihdogann)
 
-Bu depo ürün tanıtımı ve mimari özetini içerir. Görseller örnek kullanım verileri
-gösterir; gizlilik ve kullanım koşulları canlı sitededir.
+This repository contains the product showcase and architecture overview.
+Screenshots use sample data; privacy policies and terms are available on the live site.
