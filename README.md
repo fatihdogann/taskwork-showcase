@@ -20,12 +20,14 @@ focus sessions and daily reviews in one personal workspace.
 
 - **Task boards:** categories, cards, subtasks, labels, priorities and dates; drag-and-drop organization.
 - **Daily workflow:** Today, Inbox and Completed views, search and filters.
-- **Calendar:** events and tasks in the same schedule.
+- **Calendar:** events and tasks in the same schedule; ICS import/export and two-way Google Calendar transfer that runs only when you ask.
 - **Habits:** recurring routines and daily completion tracking.
-- **Focus:** work sessions and a timer.
+- **Focus:** work sessions and a timer; compare only your weekly focus total with friends.
 - **Daily reviews:** notes, reflections and past entries.
-- **Shared boards:** invitations and role-based sharing.
-- **Cross-device use:** optional account sync, offline work, Turkish/English and light/dark themes.
+- **Shared boards:** invite people by username, edit and assign cards together and see the change history.
+- **Cross-device use:** start without an account, optional account sync, offline work, Turkish/English and light/dark themes.
+- **Mobile extras:** Android and iPhone/iPad apps, a home screen widget and reminder notifications.
+- **Your data:** export as JSON backup, CSV/Markdown tasks, PDF journal and ICS calendar.
 
 <details>
 <summary>Mobile journal view</summary>

@@ -20,12 +20,14 @@ aynı kişisel yaşam panosunda birleştiren web ve mobil uygulamadır.
 
 - **Görev panoları:** kategoriler, kartlar, alt görevler, etiketler, öncelik ve tarih; sürükle/bırak ile düzenleme.
 - **Günlük akış:** Bugün, Gelen kutusu ve Tamamlanan görünümleri; arama ve filtreler.
-- **Takvim:** etkinlikler ve görevleri aynı zaman planında görme.
+- **Takvim:** etkinlikler ve görevleri aynı zaman planında görme; ICS içe/dışa aktarma ve yalnız sen istediğinde çalışan çift yönlü Google Calendar aktarımı.
 - **Ritüeller:** alışkanlık sıklığı ve günlük tamamlama takibi.
-- **Odak:** çalışma oturumları ve zamanlayıcı.
+- **Odak:** çalışma oturumları ve zamanlayıcı; arkadaşlarla yalnız haftalık odak toplamını karşılaştırma.
 - **Günlük değerlendirme:** notlar, gün değerlendirmesi ve geçmiş kayıtları.
-- **Ortak panolar:** davet ve rol tabanlı paylaşım.
-- **Cihazlar arasında kullanım:** isteğe bağlı hesap eşitlemesi; çevrimdışı çalışma, Türkçe/İngilizce ve açık/koyu tema.
+- **Ortak panolar:** kullanıcı adıyla kişi davet etme, kartları birlikte düzenleme, atama ve değişiklik geçmişini görme.
+- **Cihazlar arasında kullanım:** üye olmadan başlama, isteğe bağlı hesap eşitlemesi; çevrimdışı çalışma, Türkçe/İngilizce ve açık/koyu tema.
+- **Mobil:** Android ve iPhone/iPad uygulamaları, ana ekran widget'ı ve hatırlatıcı bildirimleri.
+- **Verin sende:** JSON yedeği, görevler için CSV/Markdown, günlük için PDF ve takvim için ICS dışa aktarma.
 
 <details>
 <summary>Mobil günlük görünümü</summary>
