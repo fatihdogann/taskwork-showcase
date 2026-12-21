@@ -14,7 +14,7 @@ aynı kişisel yaşam panosunda birleştiren web ve mobil uygulamadır.
 | [App Store](https://apps.apple.com/app/id6817678838) | iPhone uygulaması |
 | [Google Play](https://play.google.com/store/apps/details?id=com.mehmetfatihdogan.taskwork) | Android uygulaması |
 
-![TaskWork: görev kartları, kategoriler ve günlük çalışma panosu](assets/pano.png)
+![TaskWork: görev kartları, kategoriler ve günlük çalışma panosu](assets/pano-tr.webp)
 
 ## Özellikler
 

@@ -14,7 +14,7 @@ focus sessions and daily reviews in one personal workspace.
 | [App Store](https://apps.apple.com/app/id6817678838) | iPhone app |
 | [Google Play](https://play.google.com/store/apps/details?id=com.mehmetfatihdogan.taskwork) | Android app |
 
-![TaskWork: task cards, categories and daily planning board](assets/pano.png)
+![TaskWork: task cards, categories and daily planning board](assets/pano-en.webp)
 
 ## Features
 
